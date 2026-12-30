@@ -6,7 +6,7 @@
 Repositório com os algoritmos e implementações em **Python** desenvolvidos durante a disciplina de **Cálculo Numérico** do curso de **Engenharia de Computação** no **Instituto Federal Fluminense (IFF) — Campus Bom Jesus do Itabapoana**.
 
 - **Autor:** Carlos Henrique Brasil
-- **Orientação:** Prof. Rodrigo Lacerda
+- **Orientação:** Dr. Rodrigo Lacerda
 - **Curso:** Bacharelado em Engenharia de Computação — IFF Campus Bom Jesus do Itabapoana
 
 ---

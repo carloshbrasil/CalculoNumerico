@@ -35,7 +35,6 @@ Repositório com os algoritmos e implementações em **Python** desenvolvidos du
 ├── 05_edos/
 │   └── edos.py
 ├── .gitignore
-├── LICENSE
 ├── requirements.txt
 ```
 
@@ -131,6 +130,4 @@ python 05_edos/edos.py
 
 ---
 
-## Licença
 
-Este projeto está licenciado sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.

@@ -15,7 +15,8 @@ Repositório com os algoritmos e implementações em **Python** desenvolvidos du
 ## Estrutura do Repositório
 
 ```text
-.
+├── README.md
+└── Cálculo Numérico/
 ├── 01_sistemas_lineares/
 │   ├── eliminacao_gauss_simples.py
 │   ├── eliminacao_gauss_pivotacao_parcial.py

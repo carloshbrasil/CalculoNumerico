@@ -36,7 +36,6 @@ Repositório com os algoritmos e implementações em **Python** desenvolvidos du
 ├── .gitignore
 ├── LICENSE
 ├── requirements.txt
-└── README.md
 ```
 
 ---

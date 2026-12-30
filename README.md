@@ -1,8 +1,7 @@
 # Cálculo Numérico — Engenharia de Computação (IFF)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat&logo=python&logoColor=white)
-![Instituição](https://img.shields.io/badge/IFF-Campus%20Bom%20Jesus-008000?style=flat)
-![Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT-blue?style=flat)
+
 
 Repositório com os algoritmos e implementações em **Python** desenvolvidos durante a disciplina de **Cálculo Numérico** do curso de **Engenharia de Computação** no **Instituto Federal Fluminense (IFF) — Campus Bom Jesus do Itabapoana**.
 

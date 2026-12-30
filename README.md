@@ -1,4 +1,4 @@
-# Cálculo Numérico — Engenharia de Computação (IFF)
+# Cálculo Numérico 
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat&logo=python&logoColor=white)
 
